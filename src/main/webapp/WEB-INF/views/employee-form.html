@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form action="/employee/form" method="post">
+    <input type="text" name="name" th:value="${employee.fullName}"/>
+    <p th:errors=""></p>
+    <br>
+    <input type="text" name="position" th:value="${employee.position}"/>
+    <p th:errors=""></p>
+    <br>
+    <input type="text" name="salary" th:value="${employee.salary}"/>
+    <p th:errors=""></p>
+    <br>
+    <input type="image" name="image" th:value="${employee.avatar}">
+    <p th:errors=""></p>
+    <br>
+    <button type="submit">Submit</button>
+</form>
+</body>
+</html>
